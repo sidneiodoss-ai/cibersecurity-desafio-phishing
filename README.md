@@ -27,9 +27,6 @@ Este repositório documenta o desafio prático de criação de um ambiente contr
 4. **Teste e Captura:**
    * Ao acessar o IP do servidor local pelo navegador da máquina de teste e inserir dados fictícios, as credenciais são interceptadas diretamente no terminal do Kali Linux.
 
-## Resultados
-*(Insira aqui as capturas de tela salvas na sua pasta `/images`)*
-![Captura de credenciais](images/resultado.png)
 
 ## Medidas de Prevenção e Mitigação
 * **Autenticação Multifator (MFA):** Impede o acesso mesmo que a senha seja comprometida.
